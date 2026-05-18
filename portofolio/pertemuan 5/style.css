@@ -1,0 +1,26 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    width: 100%; 
+    text-align: center;
+}
+
+header {
+color: rgb(165, 156, 156);
+background-color: rgb(197, 188, 188);
+}
+
+main {
+color: rgb(181, 181, 181);
+background-color: rgb(85, 84, 84);
+height: 1000px;
+}
+
+footer {
+color: rgb(34, 35, 35);
+background-color: rgb(184, 184, 184);
+height: 200px;
+}
